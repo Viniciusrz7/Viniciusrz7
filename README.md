@@ -1,25 +1,25 @@
 # Olá, eu sou o Vinícius Reis Zimmermann! 👋
 
-### Full Stack Developer 
+### Desenvolvedor Back-end Java
 
-Atualmente focado em desenvolvimento Full Stack com Java, Typescript, Python e outras tecnologias construindo aplicações web modernas e aplicando boas práticas de arquitetura e engenharia de software.
+Foco em back-end com Java e Spring Boot: APIs REST, segurança, mensageria e testes automatizados. No front-end, trabalho com React e TypeScript.
 
 ---
 
 ### 💻 Sobre Mim
 
 - 🎓 Graduado em Análise e Desenvolvimento de Sistemas (Vianna Júnior).
-- 📚 Pós-graduando em Engenharia de Software com Java (Instituto Infnet).
+- 📚 Pós-graduado em Engenharia de Software com Java (Instituto Infnet).
 - 🛠️ Desenvolvi o projeto Zimmermann Automotiva, um sistema de ecommerce automotivo utilizando Spring Boot e React.
-- 🛠️ Desenvolvi o projeto ABase, um sistema de gestão administrativa com Typescript com Express e React.
+- 🛠️ Desenvolvi o projeto ABase, um sistema de gestão administrativa com TypeScript, Express e React.
 - 🏢 Experiência com digitalização de processos operacionais e gestão administrativa.
-- 🚀 Em constante evolução técnica com foco em, arquitetura de software e desenvolvimento de aplicações escaláveis
+- 🚀 Em constante evolução técnica com foco em arquitetura de software e desenvolvimento de aplicações escaláveis
 
 ## 🛠️ Tecnologias e Ferramentas
 
 ### Backend
 - Java
-- Typescript
+- TypeScript
 - Express
 - Node
 - NestJS
@@ -43,7 +43,7 @@ Atualmente focado em desenvolvimento Full Stack com Java, Typescript, Python e o
 ### Banco de Dados
 - PostgreSQL
 - MySQL
-- SQlite
+- SQLite
 - NoSQL
 - SQL Server
 - MongoDB
@@ -54,11 +54,11 @@ Atualmente focado em desenvolvimento Full Stack com Java, Typescript, Python e o
 - AWS
 - Vercel
 - Netlify
-- SupaBase
+- Supabase
 - Jenkins
 - Grafana
 - Prometheus
-- JMether
+- JMeter
 - SonarQube
 - Kubernetes
 - Postman
@@ -69,44 +69,56 @@ Atualmente focado em desenvolvimento Full Stack com Java, Typescript, Python e o
 - Clean Code
 - SOLID
 - Arquitetura em Camadas
-- Arquitetura Monolitica
-- Arquitetura de Microserviços
-- Desing Patterns
+- Arquitetura Monolítica
+- Arquitetura de Microsserviços
+- Design Patterns
 - Domain Driven Design
 - Test-Driven Development
 - System Design
-- Desenvolvimento Agil
+- Desenvolvimento Ágil
 - Versionamento Git
+
+### 🏎️ Carros-vini
+
+CRUD de carros com Java 21, Spring Boot 4 e React 19. O logout revoga o JWT no servidor, a exportação em CSV usa Spring Batch e o back-end tem 70 testes automatizados.
+
+[Ver o código](https://github.com/Viniciusrz7/Trabalho-Spring-React)
+
+### 🍔 Lanchonete API
+
+API REST com Spring Boot, comunicação com o serviço de entregas via OpenFeign e mensageria com RabbitMQ.
+
+[Ver o código](https://github.com/Viniciusrz7/Trabalho-INFNET-Disciplina-Desenvolvimento-de-aplica-es-Java-com-Spring-Boot-)
 
 ### 🚗 Zimmermann Automotiva
 
 Sistema completo para gerenciamento e venda de autopeças.
 
-Funcionalidades
-Autenticação JWT
-Dashboard administrativo
-Controle de estoque
-Cadastro de produtos
-Integração com WhatsApp
-APIs REST organizadas em camadas
+Funcionalidades:
+- Autenticação JWT
+- Dashboard administrativo
+- Controle de estoque
+- Cadastro de produtos
+- Integração com WhatsApp
+- APIs REST organizadas em camadas
 
 ### 🏢 ABase
 
 Sistema voltado para digitalização e organização de processos administrativos para gestão de ONG.
 
-Funcionalidades
-Organização de processos internos
-Gerenciamento de dados
-Estruturação operacional
+Funcionalidades:
+- Organização de processos internos
+- Gerenciamento de dados
+- Estruturação operacional
 
 ---
 
 ### 🎯 Objetivos de Estudo
-Arquitetura backend com Spring
-Microsserviços com Spring Cloud
-Deploy e infraestrutura com Docker e AWS
-Testes automatizados
-CI/CD e boas práticas DevOps
+- Arquitetura backend com Spring
+- Microsserviços com Spring Cloud
+- Deploy e infraestrutura com Docker e AWS
+- Testes automatizados
+- CI/CD e boas práticas DevOps
 
 ---
 
